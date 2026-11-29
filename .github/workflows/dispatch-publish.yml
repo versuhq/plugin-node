@@ -1,7 +1,7 @@
 name: Publish (Manual)
 
 on:
-  workflow_dispatch: {}  # dispatched by the Release workflow after a bump
+  workflow_dispatch:
 
 jobs:
   publish:
