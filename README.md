@@ -19,16 +19,17 @@ npm install @versu/core @versu/plugin-node
 Once installed, the plugin is discovered automatically from `node_modules` (or list it explicitly in the `plugins` array of your `versu.config.js`):
 
 ```typescript
-import { VersuRunner } from "@versu/core";
+import { Versu } from "@versu/core";
 
-const runner = new VersuRunner({
-  repoRoot: "/path/to/repository",
+const versu = new Versu({ repoRoot: "/path/to/repository" });
+
+const result = await versu.release({
   adapter: "node", // Optional - auto-detected
-  // ...other options as needed
+  // ...other options as needed; all are optional
 });
-
-const result = await runner.run();
 ```
+
+To run your own steps between writing the new versions and committing them (code generation, builds, tests), use `versu.prepare()` and then `prepared.finalize()`. See [Two-Stage Release](https://versuhq.github.io/guide/advanced/two-stage-release).
 
 ## Auto-Detection
 
