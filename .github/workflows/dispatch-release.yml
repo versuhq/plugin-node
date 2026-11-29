@@ -40,12 +40,36 @@ jobs:
       - name: Install Versu Node Plugin
         run: npm i -g @versu/plugin-node
 
-      - name: Run Versu
+      # Two-stage release: prepare writes the new version and changelog
+      # without touching git, the tree is built and tested, and only then
+      # does finalize commit, push and tag. A failed build or test leaves
+      # nothing committed, pushed or tagged.
+      - name: Prepare release
+        id: prepare
+        uses: versuhq/versu@v4
+        with:
+          mode: prepare
+          strip-module-prefix: true
+          tag-version-prefix: v
+          dry-run: ${{ inputs.dry-run }}
+
+      # Build outputs (dist/, version.ts, coverage/) are git-ignored, so
+      # finalize leaves them out of the release commit.
+      - name: Build and test the release
+        if: steps.prepare.outputs.bumped == 'true' && !inputs.dry-run
+        run: |
+          npm ci
+          npm run build
+          npm test
+
+      # Tag naming comes from the state prepare saved. Finalize reports the
+      # whole release (including created-tags), so the steps below read its
+      # outputs.
+      - name: Finalize release
         id: versu
         uses: versuhq/versu@v4
         with:
-          strip-module-prefix: true
-          tag-version-prefix: v
+          mode: finalize
           dry-run: ${{ inputs.dry-run }}
 
       - name: Create GitHub releases
