@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Next Version Placeholder -->
 
+## [2.0.0](https://github.com/versuhq/plugin-node/compare/v1.0.8...v2.0.0) - 2026-11-29
+
+### ✨ Features
+
+- Require @versu/core 4 ([2d533b1](https://github.com/versuhq/plugin-node/commit/2d533b1340ec03bcbccc0255d180474ae5667d24))
+
+### 📝 Documentation
+
+- Show the Versu API in the usage example ([6ba5699](https://github.com/versuhq/plugin-node/commit/6ba569910bd01e302fba28c0d31d7e5de8716b4f))
+
+### 🔁 CI
+
+- Release with versuhq/versu@v4 ([e420d2f](https://github.com/versuhq/plugin-node/commit/e420d2ff827d587897a8ce99a21b695c15e33ecf))
+
 ## [1.0.8](https://github.com/versuhq/plugin-node/compare/v1.0.7...v1.0.8) - 2026-10-12
 
 ### 📝 Documentation
