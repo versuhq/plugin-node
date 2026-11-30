@@ -1,12 +1,20 @@
-name: Publish (Manual)
+name: Publish
 
+# Runs for the tag a release pushes (the release job pushes with a token
+# whose pushes trigger workflows). Can also be run by hand at a tag:
+# gh workflow run dispatch-publish.yml --ref <tag>
 on:
+  push:
+    tags:
+      - "v*"
   workflow_dispatch:
 
 jobs:
   publish:
     name: Publish
     runs-on: ubuntu-latest
+    # A manual run must be at a release tag
+    if: startsWith(github.ref, 'refs/tags/v')
 
     permissions:
       id-token: write
