@@ -44,28 +44,28 @@
   ],
   "types": "dist/index.d.ts",
   "dependencies": {
-    "execa": "^10.1.0",
+    "execa": "^10.2.1",
     "fast-glob": "^3.3.3",
-    "yaml": "^2.8.1"
+    "yaml": "^2.9.1"
   },
   "peerDependencies": {
-    "@versu/core": "^4.0.1"
+    "@versu/core": "^5.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^24.13.2",
-    "@types/semver": "^7.7.1",
-    "@versu/core": "^4.0.1",
-    "@vitest/coverage-v8": "^4.1.9",
-    "eslint": "^10.5.0",
-    "pnpm": "^11.5.1",
-    "prettier": "^3.8.4",
+    "@types/node": "^24.19.4",
+    "@types/semver": "^7.8.0",
+    "@versu/core": "^5.0.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
+    "pnpm": "^12.23.0",
+    "prettier": "^3.10.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.61.1",
-    "vitest": "^4.1.9",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2",
     "yarn-classic": "npm:yarn@^1.22.22",
-    "yarn-modern": "npm:@yarnpkg/cli-dist@^4.18.1",
-    "yarn-v2": "npm:@yarnpkg/cli-dist@2.4.2"
+    "yarn-modern": "npm:@yarnpkg/cli-dist@^4.19.0",
+    "yarn-v2": "npm:@yarnpkg/cli-dist@^2.4.2"
   },
   "engines": {
     "node": ">=24"
