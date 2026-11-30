@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Next Version Placeholder -->
 
+## [3.0.1](https://github.com/versuhq/plugin-node/compare/v3.0.0...v3.0.1) - 2026-11-30
+
+### 🤖 Build
+
+* Pin yarn-v2 and review install scripts ([b3aa4e9](https://github.com/versuhq/plugin-node/commit/b3aa4e9c8da2eb1424eef7afbe2546ad670ea237))
+* Update @versu/core to v5.0.2 ([0530fb8](https://github.com/versuhq/plugin-node/commit/0530fb8323aa2d964c0f32d249c7817146698029))
+
 ## [3.0.0](https://github.com/versuhq/plugin-node/compare/v2.0.1...v3.0.0) - 2026-11-30
 
 ### ✨ Features
