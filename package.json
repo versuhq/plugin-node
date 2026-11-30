@@ -65,12 +65,14 @@
     "vitest": "^5.1.2",
     "yarn-classic": "npm:yarn@^1.22.22",
     "yarn-modern": "npm:@yarnpkg/cli-dist@^4.19.0",
-    "yarn-v2": "npm:@yarnpkg/cli-dist@^2.4.2"
+    "yarn-v2": "npm:@yarnpkg/cli-dist@2.4.2"
   },
   "engines": {
     "node": ">=24"
   },
   "allowScripts": {
-    "fsevents@2.3.3": true
+    "fsevents@2.3.3": true,
+    "yarn": false,
+    "pnpm@12.23.0": true
   }
 }
