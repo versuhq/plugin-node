@@ -49,7 +49,7 @@ jobs:
       # nothing committed, pushed or tagged.
       - name: Prepare release
         id: prepare
-        uses: versuhq/versu@v5
+        uses: versuhq/versu@v6
         with:
           mode: prepare
           strip-module-prefix: true
@@ -73,7 +73,7 @@ jobs:
       - name: Finalize release
         id: versu
         if: ${{ !inputs.dry-run }}
-        uses: versuhq/versu@v5
+        uses: versuhq/versu@v6
         with:
           mode: finalize
           dry-run: ${{ inputs.dry-run }}
