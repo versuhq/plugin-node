@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Next Version Placeholder -->
 
+## [4.0.1](https://github.com/versuhq/plugin-node/compare/v4.0.0...v4.0.1) - 2026-12-21
+
+### 🔁 CI
+
+* Dispatch publishing with the default token ([fd2ec8c](https://github.com/versuhq/plugin-node/commit/fd2ec8cbe4e5f38f3bf2a5b7a3ddeb99eb5d6c7a))
+
 ## [4.0.0](https://github.com/versuhq/plugin-node/compare/v3.0.1...v4.0.0) - 2026-12-02
 
 ### ✨ Features
